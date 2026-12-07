@@ -1,0 +1,6 @@
+{
+  "name": "iPhone Archive",
+  "description": "Interactive 3D hardware museum, technical specification archive, feature comparison timeline, and unlockable iOS simulator covering every iPhone from 3G to 18 Pro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
